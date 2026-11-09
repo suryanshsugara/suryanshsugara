@@ -170,7 +170,7 @@ I'm actively looking for **internship and full-time opportunities** in software 
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/View_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://suryanshsugara.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/View_Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://suryansh.is-cool.dev/)
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/suryanshsinghsugara)
 
 </div>
