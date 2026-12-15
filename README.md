@@ -1,12 +1,12 @@
 <div align="center">
 
-![Intro](./assets/hero.svg?v=6)
+![Intro](./assets/hero.svg?v=7)
 
-![About](./assets/about-life.svg?v=6)
+![About](./assets/about-life.svg?v=7)
 
-![Stack](./assets/stack.svg?v=6)
+![Stack](./assets/stack.svg?v=7)
 
-![Projects](./assets/projects.svg?v=6)
+![Projects](./assets/projects.svg?v=7)
 
 <div align="center">
 
@@ -14,9 +14,9 @@
 
 </div>
 
-![Numbers](./assets/achievements.svg?v=6)
+![Numbers](./assets/achievements.svg?v=7)
 
-![Experience](./assets/experience.svg?v=6)
+![Experience](./assets/experience.svg?v=7)
 
 <div align="center">
 
@@ -27,13 +27,13 @@
 
 </div>
 
-![ID](./assets/id-dashboard.svg?v=6)
+![ID](./assets/id-dashboard.svg?v=7)
 
-![Connect](./assets/connect.svg?v=6)
+![Connect](./assets/connect.svg?v=7)
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1a1a?style=for-the-badge&logo=linkedin&logoColor=D4AF37&labelColor=0a0a0a)](https://linkedin.com/in/suryanshsinghsugara) [![Portfolio](https://img.shields.io/badge/Portfolio-1a1a1a?style=for-the-badge&logo=googlechrome&logoColor=D4AF37&labelColor=0a0a0a)](https://suryanshsugara.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1a1a?style=for-the-badge&logo=linkedin&logoColor=D4AF37&labelColor=0a0a0a)](https://linkedin.com/in/suryanshsinghsugara) [![Portfolio](https://img.shields.io/badge/Portfolio-1a1a1a?style=for-the-badge&logo=googlechrome&logoColor=D4AF37&labelColor=0a0a0a)](http://suryansh.is-cool.dev/)
 
 <sub>Open to internships and full-time software engineering roles.</sub>
 
