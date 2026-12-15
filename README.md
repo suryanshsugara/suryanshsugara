@@ -1,12 +1,12 @@
 <div align="center">
 
-![Intro](./assets/hero.svg?v=4)
+![Intro](./assets/hero.svg?v=5)
 
-![About](./assets/about-life.svg?v=4)
+![About](./assets/about-life.svg?v=5)
 
-![Stack](./assets/stack.svg?v=4)
+![Stack](./assets/stack.svg?v=5)
 
-![Projects](./assets/projects.svg?v=4)
+![Projects](./assets/projects.svg?v=5)
 
 <div align="center">
 
@@ -14,11 +14,11 @@
 
 </div>
 
-![Numbers](./assets/achievements.svg?v=4)
+![Numbers](./assets/achievements.svg?v=5)
 
-![ID](./assets/id-dashboard.svg?v=4)
+![ID](./assets/id-dashboard.svg?v=5)
 
-![Connect](./assets/connect.svg?v=4)
+![Connect](./assets/connect.svg?v=5)
 
 <div align="center">
 
