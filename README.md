@@ -1,12 +1,12 @@
 <div align="center">
 
-![Intro](./assets/hero.svg?v=5)
+![Intro](./assets/hero.svg?v=6)
 
-![About](./assets/about-life.svg?v=5)
+![About](./assets/about-life.svg?v=6)
 
-![Stack](./assets/stack.svg?v=5)
+![Stack](./assets/stack.svg?v=6)
 
-![Projects](./assets/projects.svg?v=5)
+![Projects](./assets/projects.svg?v=6)
 
 <div align="center">
 
@@ -14,11 +14,22 @@
 
 </div>
 
-![Numbers](./assets/achievements.svg?v=5)
+![Numbers](./assets/achievements.svg?v=6)
 
-![ID](./assets/id-dashboard.svg?v=5)
+![Experience](./assets/experience.svg?v=6)
 
-![Connect](./assets/connect.svg?v=5)
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=suryanshsugara&show_icons=true&theme=transparent&title_color=D4AF37&icon_color=F5D77A&text_color=F6EFDC&bg_color=0A0A0A&border_color=D4AF37&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suryanshsugara&layout=compact&show_icons=true&theme=transparent&title_color=D4AF37&icon_color=F5D77A&text_color=F6EFDC&bg_color=0A0A0A&border_color=D4AF37&hide_border=false" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com/?user=suryanshsugara&background=0A0A0A&stroke=D4AF37&ring=D4AF37&fire=F5D77A&currStreakNum=F6EFDC&sideNums=F6EFDC&currStreakLabel=D4AF37&sideLabels=D4AF37&dates=F6EFDC&border=D4AF37" alt="Streak"/>
+
+</div>
+
+![ID](./assets/id-dashboard.svg?v=6)
+
+![Connect](./assets/connect.svg?v=6)
 
 <div align="center">
 
