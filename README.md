@@ -1,24 +1,31 @@
-![Intro](./assets/hero.svg?v=2)
+<div align="center">
 
-![About](./assets/about-life.svg?v=2)
+![Intro](./assets/hero.svg?v=3)
 
-![Stack](./assets/stack.svg?v=2)
+![About](./assets/about-life.svg?v=3)
 
-![ID](./assets/id-dashboard.svg?v=2)
+![Stack](./assets/stack.svg?v=3)
 
-![Connect](./assets/connect.svg?v=2)
+![Projects](./assets/projects.svg?v=3)
 
 <div align="center">
 
-[LinkedIn](https://linkedin.com/in/suryanshsinghsugara) · [Portfolio](https://suryanshsugara.vercel.app/)
+[**Beat Vault**](https://evadeproductions.com) &nbsp;|&nbsp; [**RBSK Field Surveyor**](https://github.com/Somyaranjan-Jena/RBSK-Field-Surveyor) &nbsp;|&nbsp; [**FinRL Trading Agent**](https://github.com/suryanshsugara/finrl-trading) &nbsp;|&nbsp; [**AI Resume Optimizer**](https://github.com/suryanshsugara/antigravity-resume)
 
 </div>
 
-## Projects
+![Numbers](./assets/achievements.svg?v=3)
 
-| Project | Description |
-|---|---|
-| [Evade Productions Beat Vault](https://evadeproductions.com) | Storefront for licensing beats, loops and melodies with a Listening Pass, custom production, admin portal and automatic sales. |
-| [RBSK Field Surveyor](https://github.com/Somyaranjan-Jena/RBSK-Field-Surveyor) | Production PWA for child health screening across 14 Odisha district hospitals. |
-| [FinRL Trading Agent](https://github.com/suryanshsugara/finrl-trading) | Multi-agent RL trading model, 11.15% simulated returns across 39 stocks. |
-| [AI Resume Optimizer](https://github.com/suryanshsugara/antigravity-resume) | Client-side ATS optimizer with keyword matching, gap analysis and PDF export. |
+![ID](./assets/id-dashboard.svg?v=3)
+
+![Connect](./assets/connect.svg?v=3)
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/suryanshsinghsugara) [![Portfolio](https://img.shields.io/badge/Portfolio-247BFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://suryanshsugara.vercel.app/)
+
+<sub>Open to internships and full-time software engineering roles.</sub>
+
+</div>
+
+</div>
